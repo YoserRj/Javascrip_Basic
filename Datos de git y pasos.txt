@@ -30,3 +30,6 @@ copia la url para enviar
 en lo verde code, para copiado, y voy escribir en gitbush: git clone 
 descegar git y visual y sincronizae carpeta
 live server, error lens,Material icon themem ident - rainbow, por si las mosqui spanish language
+Git: es un despliegue
+actias
+senats
