@@ -1,10 +1,15 @@
+Orden como crear
 git init
 git branch -M main
 git add .
-git push
-git pull
-git status
+git commit -m ""
+git config --global user.name "Nombre usuario"
+git config --global user.email "Correo del usuario"
+copiar link del repositorio nuevo
+
+
 git init es para inicializar un trpositorio local "repositorio nuevo"
+
 git Branch -M main: para renombrar la rama master por main.
 
 git add . "este comando sirve para agregar todos los archivos"
@@ -12,13 +17,15 @@ git add . "este comando sirve para agregar todos los archivos"
 git commit -m "firt commit" (este comando sirve para nombrar la versión de subida)
 git push "sube los cambios al repositorio en la web o nube".
 git pull "jala los cambios del repositorio web"
-git status "comprueba si hay cambios o el estado de los archivos"
+git status "comprueba si hay cambios o el estado de los archivos o verifica que hay de nuevo 
 
 configuracion del usuario local git
 $ git config --global user.name "Nombre usuario"
 $ git config --global user.email "Correo del usuario"
+
 primero debe borrar los credenciales
 "recuerde abrir las credenciales"
+
 WINDONW + S: Borra credenciales de git
 "todo lo que diga git"
 
@@ -33,3 +40,23 @@ live server, error lens,Material icon themem ident - rainbow, por si las mosqui 
 Git: es un despliegue
 actias
 senats
+
+esto sirve para ver cual es usurio global y donde esta guarda sus credenciales 
+git config --global --list
+despues de esto debe aparecer el correo y el nombre del usurio
+
+este es para mostrar todo a detalle
+git config --list
+
+clear: LIMPIAR consola
+
+borrar credenciales con codigo
+el siguiente comando es para borrar el usuario global 
+git config --global --unset user.name: para borrar el nombre del usuario
+
+git config --global --unset user.eamil: borra el correo
+
+para que no sea su computadora personal debes hacer este siguente comando, para no borrar credenciales
+git config user.name"YoserRj"
+git config user.email"yoserlamabla@gmail.com"
+nuevamente se hace el commit y para logiarse a github
