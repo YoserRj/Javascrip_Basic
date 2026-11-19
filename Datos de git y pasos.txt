@@ -31,7 +31,7 @@ WINDONW + S: Borra credenciales de git
 
 git status "si aparece en rojo, ha sido modificado"
 git commit 
-git clone + URL (Clonar )
+git clone + URL (Clonar ) debes pegar el link donde aparece code HTTOPS:y ese link Local https://github.com/YoserRj/LaptopSena.git
 
 copia la url para enviar
 en lo verde code, para copiado, y voy escribir en gitbush: git clone 
