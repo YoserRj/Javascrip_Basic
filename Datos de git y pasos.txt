@@ -60,3 +60,6 @@ para que no sea su computadora personal debes hacer este siguente comando, para 
 git config user.name"YoserRj"
 git config user.email"yoserlamabla@gmail.com"
 nuevamente se hace el commit y para logiarse a github
+
+cuando no aparezca que se esta subiendo un archivo o esta ejecucion y no te deje subir debes borrar el index.lock con estos comando o borrarlo manual
+rm -f .git/y lo que voy a borrar
