@@ -63,3 +63,14 @@ nuevamente se hace el commit y para logiarse a github
 
 cuando no aparezca que se esta subiendo un archivo o esta ejecucion y no te deje subir debes borrar el index.lock con estos comando o borrarlo manual
 rm -f .git/y lo que voy a borrar
+
+para subir con credenciales
+git init
+git branch -M main
+git config user.name"YoserRj"
+git config user.email"yoserlamabla@gmail.com"
+git add .
+git commit -m "comentario"
+copia el url o linkd de nuevo repositorio
+git remote add origin https://github.com/YoserRj/REACT_Yoser.git
+git push -u origin main
